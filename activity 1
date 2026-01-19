@@ -1,0 +1,8 @@
+<html>
+    <head>
+        <title>My hobbies</title>
+        <body>
+            <button onclick="console.log(I have many hobbies & some of them are Dancing singing painting etc)"
+        </body>
+    </head>
+</html>
